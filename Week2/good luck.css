@@ -1,0 +1,12 @@
+
+h1{
+    font-family: "Arial Black", Gadget, sans-serif;
+    color: rgb(221, 67, 21);
+    text-align:center;
+}
+body {
+  background-image: url('https://images.pexels.com/photos/14831642/pexels-photo-14831642.jpeg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
